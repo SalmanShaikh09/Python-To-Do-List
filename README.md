@@ -151,3 +151,18 @@ Note: `tasks.json` is excluded from the public repository to avoid sharing perso
 
 Developed as a Python intermediate-level learning project.
 
+
+
+
+
+## Screenshots
+
+### 1. View All Tasks
+![View All Tasks](screenshots/view-all-tasks.png)
+
+### 2. Add New Task
+![Add New Task](screenshots/add-task.png)
+
+### 3. Search Task
+![Search Task](screenshots/search-task.png)
+
